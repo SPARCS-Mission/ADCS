@@ -16,7 +16,7 @@ epoch.DecimalYear = decyear(epoch.Year, epoch.Month, epoch.Day, epoch.Hour, epoc
 Semi_major_axis = 6871000;                     % (m) - Altitude 500km -> 6371+500
 Inclination = 97.4;                            % (deg) - SSO Orbit inclination
 RAAN = 45;                                     % (deg) 45
-Argument_of_latitude = 55;                     % (deg) 95
+Argument_of_latitude = 125;                     % (deg) 95
 simulator.EarthGConst = 3.986004418e14;        % Earth's standard gravitational parameter in m^3/s^2
 % =========================================================================
 %% Attitude Kinematics & Dynamics
@@ -445,3 +445,31 @@ P0 = blkdiag(P0_att, P0_bias);
 %% Momentum Management
 h_bias = [0; 0; 0];  % Desired h
 Controller.Desat.K_desat = 0.005;
+
+% =========================================================================
+%% Phase B MEKF Attitude Estimator Parameters (Scalar-First Convention)
+% =========================================================================
+MEKF.dt = 0.01;                                  % Base sample time (100 Hz) [s]
+
+% 1. Process Noise Parameters (Table 5.3 - IAM-20680 Gyroscope)
+MEKF.sigma_v = 1.40e-4;                          % ARW [rad/s/sqrt(Hz)]
+MEKF.sigma_u = 3.50e-6;                          % RRW [rad/s^1.5]
+
+q_theta = (MEKF.sigma_v^2) * MEKF.dt + (1/3) * (MEKF.sigma_u^2) * (MEKF.dt^3);
+q_bias  = (MEKF.sigma_u^2) * MEKF.dt;
+q_cross = -0.5 * (MEKF.sigma_u^2) * (MEKF.dt^2);
+
+MEKF.Q_k = [ q_theta * eye(3), q_cross * eye(3);
+             q_cross * eye(3), q_bias  * eye(3) ];
+
+% 2. Measurement Noise Covariance Matrices (Table 5.3)
+MEKF.sigma_mag = 1.20e-3;                        % RM3100 noise [rad]
+MEKF.sigma_css = 3.50e-3;                        % Sun sensor noise [rad]
+
+MEKF.R_mag = (MEKF.sigma_mag^2) * eye(3);
+MEKF.R_css = (MEKF.sigma_css^2) * eye(3);
+
+% 3. Initial State and Covariance (Scalar-First: q = [q_scalar; q_vec])
+MEKF.q0    = [1; 0; 0; 0];                       % [q1 (scalar); q2; q3; q4]
+MEKF.bias0 = [0; 0; 0];                          % Initial gyro bias [rad/s]
+MEKF.P0    = diag([0.1, 0.1, 0.1, 1e-4, 1e-4, 1e-4]);
