@@ -6,7 +6,7 @@ With **GNSS Driver v2.1** verified and frozen, the low-level sensor acquisition 
 
 ```mermaid
 flowchart TB
-    subgraph L1 ["Layer 1: Hardware & Drivers (DONE - v2.1)"]
+    subgraph L1 ["Layer 1: Hardware & Drivers (v2.1)"]
         DRV[GNSS UBX Driver<br/>GNSS.c / GNSS.h]
         SENS[IMU / Mag / Sun Sensors<br/>ICM20602, LIS2MDL, SS]
     end
