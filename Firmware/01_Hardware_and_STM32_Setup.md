@@ -6,8 +6,6 @@ parent: "[[00_GNSS_Driver_Overview]]"
 
 # Hardware & STM32CubeMX Setup
 
-← Back to [[README]]
-
 This note documents the physical connections on `ADCS_V1` and the required STM32CubeIDE (`.ioc`) settings.
 
 ## 1. Pinout & Schematic Connections (`ADCS_V1.pdf`)
