@@ -6,8 +6,6 @@ parent: "[[00_GNSS_Driver_Overview]]"
 
 # Roadmap: Higher-Layer FSW & UKF Integration
 
-← Back to [[00_GNSS_Driver_Overview]]
-
 With **GNSS Driver v2.1** verified and frozen, the low-level sensor acquisition layer is complete. This note outlines how the upper Flight Software (FSW) layers stack on top of this driver and what to build next.
 
 ## 1. Layered ADCS / GNC Software Architecture
