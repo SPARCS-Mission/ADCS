@@ -6,8 +6,6 @@ parent: "[[00_GNSS_Driver_Overview]]"
 
 # Software Architecture & Public API
 
-← Back to [[00_GNSS_Driver_Overview]]
-
 ## 1. Circular DMA Ring Buffer & Error Recovery
 
 Instead of triggering an interrupt on every single byte (which wastes CPU cycles at `115200 baud`), `UART7_RX` runs **Circular DMA** into a 32-byte-aligned `1024`-byte buffer (`GNSS_DMA_Buffer`).
