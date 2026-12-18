@@ -6,8 +6,6 @@ parent: "[[00_GNSS_Driver_Overview]]"
 
 # UBX Protocol & Receiver Configuration
 
-← Back to [[00_GNSS_Driver_Overview]]
-
 ## 1. Why Binary UBX Instead of NMEA?
 
 Standard NMEA sentences (`$GPGGA`, `$GPRMC`, etc.) are human-readable ASCII text, which makes them inefficient and incomplete for spacecraft navigation:
