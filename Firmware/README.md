@@ -1,11 +1,10 @@
 ---
-title: GNSS Driver Overview (ADCS FSW v2.1)
-tags: [ADCS, GNSS, STM32H7, UBX, FSW, MOC]
-status: Final (v2.1)
+title: GNSS Driver Overview (v2.1)
+status: Working / under validation (v2.1)
 hardware: STM32H723VGT6 + u-blox NEO-M8T
 ---
 
-# GNSS Driver Overview (v2.1 — FSW Ready)
+# GNSS Driver Overview (v2.1)
 
 This note is the central hub for the **u-blox NEO-M8T** GNSS driver running on the CubeSat ADCS board (`STM32H723VGT6`). It documents how the driver works, how it is configured, how to read its outputs, and how higher-level Flight Software (FSW) modules—such as the Orbit Determination UKF and ADCS environmental models—connect to it.
 
