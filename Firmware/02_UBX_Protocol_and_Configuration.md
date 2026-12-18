@@ -1,9 +1,3 @@
----
-title: UBX Protocol & Receiver Configuration
-tags: [ADCS, GNSS, UBX, Protocol]
-parent: "[[00_GNSS_Driver_Overview]]"
----
-
 # UBX Protocol & Receiver Configuration
 
 ## 1. Why Binary UBX Instead of NMEA?
@@ -24,7 +18,9 @@ Every UBX packet follows this exact byte layout:
 | `0xB5` | `0x62` | 1 byte | 1 byte | 2 bytes | `N` bytes | 1 byte | 1 byte |
 
 - **Checksum scope:** `CK_A` and `CK_B` are computed over `Class`, `ID`, `Length`, and `Payload` (excluding the two sync bytes):
-  $$\text{CK\_A} = (\text{CK\_A} + \text{byte}) \bmod 256, \qquad \text{CK\_B} = (\text{CK\_B} + \text{CK\_A}) \bmod 256$$
+  ```math
+  \text{CK\_A} = (\text{CK\_A} + \text{byte}) \bmod 256, \qquad \text{CK\_B} = (\text{CK\_B} + \text{CK\_A}) \bmod 256
+  ```
 - In our driver, checksums are always computed dynamically in `GNSS_SendUbx()`—never hardcoded—to eliminate manual byte errors.
 
 ## 3. Startup Sequence & Safe `9600 → 115200` Baud Handoff
