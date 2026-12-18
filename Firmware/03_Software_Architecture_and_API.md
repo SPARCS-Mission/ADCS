@@ -1,9 +1,3 @@
----
-title: Software Architecture & Public API
-tags: [ADCS, GNSS, Architecture, API, C]
-parent: "[[00_GNSS_Driver_Overview]]"
----
-
 # Software Architecture & Public API
 
 ## 1. Circular DMA Ring Buffer & Error Recovery
