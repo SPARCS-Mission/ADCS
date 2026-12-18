@@ -6,8 +6,6 @@ parent: "[[00_GNSS_Driver_Overview]]"
 
 # Data Dictionary & Verification Checklist
 
-← Back to [[00_GNSS_Driver_Overview]]
-
 This note explains every key output variable in plain English so anyone joining the ADCS team can inspect and use the driver immediately.
 
 ## 1. Key Concepts for Non-Specialists
