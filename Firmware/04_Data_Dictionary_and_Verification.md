@@ -1,19 +1,13 @@
----
-title: Data Dictionary & Verification Checklist
-tags: [ADCS, GNSS, Reference, Debugging]
-parent: "[[00_GNSS_Driver_Overview]]"
----
-
 # Data Dictionary & Verification Checklist
 
 This note explains every key output variable in plain English so anyone joining the ADCS team can inspect and use the driver immediately.
 
 ## 1. Key Concepts for Non-Specialists
 
-- **ECEF (Earth-Centered, Earth-Fixed):** A 3D Cartesian coordinate frame with its origin at Earth's center of mass that rotates with the Earth. On the ground, $|\mathbf{r}_{\text{ECEF}}| \approx 6{,}371\text{ km}$; in 500 km LEO, $|\mathbf{r}_{\text{ECEF}}| \approx 6{,}871\text{ km}$. We use `double` (64-bit) because 32-bit `float` loses ~0.5 m precision at Earth-radius scales.
+- **ECEF (Earth-Centered, Earth-Fixed):** A 3D Cartesian coordinate frame with its origin at Earth's center of mass that rotates with the Earth. On the ground, $`\lvert \mathbf{r}_{\text{ECEF}} \rvert \approx 6{,}371\text{ km}`$; in 500 km LEO, $`\lvert \mathbf{r}_{\text{ECEF}}\rvert \approx 6{,}871\text{ km}`$. We use `double` (64-bit) because 32-bit `float` loses ~0.5 m precision at Earth-radius scales.
 - **DOP (Dilution of Precision):** A dimensionless multiplier describing satellite geometry. Lower is better: `< 2` is excellent, `2–5` is good, `> 8` is poor. **`pDOP`** covers 3D position; **`gDOP`** covers 3D position + time.
-- **1-Sigma Per-Axis (`posSigmaAxis_m`, `velSigmaAxis_mps`):** u-blox reports 3D spherical accuracy (`pAcc`, `sAcc`). To build a diagonal UKF measurement noise matrix $R$, we divide by $\sqrt{3}$ and enforce a minimum floor (`1.0 m` / `0.05 m/s`) so the filter never becomes overconfident.
-- **Julian Date (`JD`) & `J2000`:** Continuous astronomical time scales used in orbital mechanics. `J2000.0` is `2000-01-01 12:00:00`. Terrestrial Time ($TT$) is uniform atomic time for orbit/ephemeris math: $TT = UTC + 51.184 + \text{leapSec}$.
+- **1-Sigma Per-Axis (`posSigmaAxis_m`, `velSigmaAxis_mps`):** u-blox reports 3D spherical accuracy (`pAcc`, `sAcc`). To build a diagonal UKF measurement noise matrix $`R`$, we divide by $`\sqrt{3}`$ and enforce a minimum floor (`1.0 m` / `0.05 m/s`) so the filter never becomes overconfident.
+- **Julian Date (`JD`) & `J2000`:** Continuous astronomical time scales used in orbital mechanics. `J2000.0` is `2000-01-01 12:00:00`. Terrestrial Time ($`TT`$) is uniform atomic time for orbit/ephemeris math: $`TT = UTC + 51.184 + \text{leapSec}`$.
 
 ## 2. Primary Output Variables (`GNSS_LatestSol`)
 
