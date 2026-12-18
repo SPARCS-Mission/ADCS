@@ -13,12 +13,12 @@ This note explains every key output variable in plain English so anyone joining 
 
 | Variable | Type / Unit | Meaning & UKF Role |
 | :--- | :--- | :--- |
-| `posEcef_m[3]` | `double[3]` (`m`) | $[X, Y, Z]_{\text{ECEF}}$ — primary UKF position measurement. |
-| `velEcef_mps[3]` | `double[3]` (`m/s`) | $[V_x, V_y, V_z]_{\text{ECEF}}$ — primary UKF velocity measurement. |
-| `posEcefNorm_m` | `double` (`m`) | $|\mathbf{r}_{\text{ECEF}}|$, used for physical plausibility gating. |
-| `velEcefNorm_mps` | `double` (`m/s`) | $|\mathbf{v}_{\text{ECEF}}|$, near `0` on a lab bench; `~7600` in LEO. |
-| `posSigmaAxis_m` | `float` (`m`) | Per-axis position $\sigma$; square it ($\sigma^2$) for $R_{\text{pos}}$ diagonal. |
-| `velSigmaAxis_mps` | `float` (`m/s`) | Per-axis velocity $\sigma$; square it ($\sigma^2$) for $R_{\text{vel}}$ diagonal. |
+| `posEcef_m[3]` | `double[3]` (`m`) | $`[X, Y, Z]_{\text{ECEF}}`$ — primary UKF position measurement. |
+| `velEcef_mps[3]` | `double[3]` (`m/s`) | $`[V_x, V_y, V_z]_{\text{ECEF}}`$ — primary UKF velocity measurement. |
+| `posEcefNorm_m` | `double` (`m`) | $`\lvert\mathbf{r}_{\text{ECEF}}\rvert`$, used for physical plausibility gating. |
+| `velEcefNorm_mps` | `double` (`m/s`) | $`\lvert\mathbf{v}_{\text{ECEF}}\rvert`$, near `0` on a lab bench; `~7600` in LEO. |
+| `posSigmaAxis_m` | `float` (`m`) | Per-axis position $`\sigma`$; square it ($`\sigma^2`$) for $`R_{\text{pos}}`$ diagonal. |
+| `velSigmaAxis_mps` | `float` (`m/s`) | Per-axis velocity $`\sigma`$; square it ($`\sigma^2`$) for $`R_{\text{vel}}`$ diagonal. |
 | `dtSec` / `epochGap` | `double` (`s`) / `bool` | Exact time step since last epoch (`1.0` nominal); `epochGap` flags missed epochs. |
 | `lockStatus` | `GNSS_LockStatus_t` | `NO_FIX (0)`, `TIME_ONLY (1)`, `2D_FIX (2)`, `3D_DEGRADED (3)`, `3D_VALID (4)`, `STALE (5)`. |
 | `fixOk` / `numSV` | `bool` / `uint8_t` | Receiver's internal `gnssFixOK` flag and number of satellites used (`>= 4`). |
