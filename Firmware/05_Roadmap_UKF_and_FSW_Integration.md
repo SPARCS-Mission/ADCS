@@ -39,9 +39,9 @@ flowchart TB
 
 1. **Build the Time & Coordinate Transform Module (`Frames.c/.h`):**
    - Consume `GNSS_LatestSol.utc.julianDateUtc`, `j2000SecUtc`, and `ttMinusUtcSec`.
-   - Implement Earth Rotation Angle (ERA / GMST) to convert `posEcef_m` and `velEcef_mps` into the **ECI (J2000)** inertial frame (remembering the Coriolis term $\mathbf{v}_{\text{ECI}} = \mathbf{R}_{\text{ECEF}}^{\text{ECI}}(\mathbf{v}_{\text{ECEF}} + \boldsymbol{\omega}_\oplus \times \mathbf{r}_{\text{ECEF}})$).
+   - Implement Earth Rotation Angle (ERA / GMST) to convert `posEcef_m` and `velEcef_mps` into the **ECI (J2000)** inertial frame (remembering the Coriolis term $`\mathbf{v}_{\text{ECI}} = \mathbf{R}_{\text{ECEF}}^{\text{ECI}}(\mathbf{v}_{\text{ECEF}} + \boldsymbol{\omega}_\oplus \times \mathbf{r}_{\text{ECEF}})`$).
 2. **Implement the Orbit Determination UKF (`OrbitUKF.c/.h`):**
-   - **State vector:** $\mathbf{x} = [\mathbf{r}_{\text{ECI}}, \mathbf{v}_{\text{ECI}}]^T \in \mathbb{R}^6$ in `double` precision.
+   - **State vector:** $`\mathbf{x} = [\mathbf{r}_{\text{ECI}}, \mathbf{v}_{\text{ECI}}]^T \in \mathbb{R}^6`$ in `double` precision.
    - **Dynamics (Prediction):** Two-body gravity + $J_2$ oblateness perturbation integrated with RK4 using `GNSS_LatestSol.dtSec` (or fixed `1 s` ticks during GNSS outages).
    - **Measurement Update:** Triggered only when `GNSS_IsUkfMeasurementValid()` returns `true`. Build the diagonal measurement covariance $R$ directly from `posSigmaAxis_m^2` and `velSigmaAxis_mps^2`.
 3. **Connect ADCS Environment Models:**
