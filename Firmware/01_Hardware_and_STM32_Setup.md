@@ -1,9 +1,3 @@
----
-title: Hardware & STM32CubeMX Setup
-tags: [ADCS, GNSS, Hardware, STM32H7, DMA]
-parent: "[[00_GNSS_Driver_Overview]]"
----
-
 # Hardware & STM32CubeMX Setup
 
 This note documents the physical connections on `ADCS_V1` and the required STM32CubeIDE (`.ioc`) settings.
@@ -26,7 +20,7 @@ This note documents the physical connections on `ADCS_V1` and the required STM32
 2. **Passive Antenna Only on `ADCS_V1`:**
    Because `VCC_RF` is unconnected and there is no bias-tee on `RF_IN`, `J6` supplies **0 V DC**. Use a **passive ceramic patch antenna** (the NEO-M8T has an internal LNA + SAW filter designed for passive antennas). An unpowered active antenna will heavily attenuate GPS signals.
 3. **Shared Reset Line (`nRST`):**
-   Every ST-Link debug reset also hard-resets the NEO-M8T, returning its UART1 to the factory default `9600 baud`. The driver handles this automatically during `GNSS_Configure()` (see [[02_UBX_Protocol_and_Configuration]]).
+   Every ST-Link debug reset also hard-resets the NEO-M8T, returning its UART1 to the factory default `9600 baud`. The driver handles this automatically during `GNSS_Configure()` (see [02. UBX Protocol and Configuration](./02_UBX_Protocol_and_Configuration.md)).
 
 ## 3. Required STM32CubeIDE (`.ioc`) Settings
 
