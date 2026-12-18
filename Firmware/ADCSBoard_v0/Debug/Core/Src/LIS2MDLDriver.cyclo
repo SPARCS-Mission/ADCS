@@ -1,0 +1,11 @@
+../Core/Src/LIS2MDLDriver.c:30:6:sensor_init	1
+../Core/Src/LIS2MDLDriver.c:71:5:sensor_self_test	14
+../Core/Src/LIS2MDLDriver.c:157:6:lis2mdl_init	1
+../Core/Src/LIS2MDLDriver.c:178:5:lis2mdl_self_test	1
+../Core/Src/LIS2MDLDriver.c:184:6:lis2mdl_read	6
+../Core/Src/LIS2MDLDriver.c:223:16:platform_0_write	1
+../Core/Src/LIS2MDLDriver.c:234:16:platform_1_write	1
+../Core/Src/LIS2MDLDriver.c:256:16:platform_0_read	1
+../Core/Src/LIS2MDLDriver.c:268:16:platform_1_read	1
+../Core/Src/LIS2MDLDriver.c:286:13:platform_delay	1
+../Core/Src/LIS2MDLDriver.c:294:13:platform_init	1

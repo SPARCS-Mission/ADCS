@@ -1,0 +1,9 @@
+../Core/Src/ICM20602.c:11:9:ICM20602_Readbyte	2
+../Core/Src/ICM20602.c:24:6:ICM20602_Readbytes	2
+../Core/Src/ICM20602.c:35:6:ICM20602_Writebyte	2
+../Core/Src/ICM20602.c:46:6:ICM20602_Writebytes	2
+../Core/Src/ICM20602.c:59:6:enable_power_management	1
+../Core/Src/ICM20602.c:74:5:ICM20602_Initialization	4
+../Core/Src/ICM20602.c:157:6:ICM20602_Get6AxisRawData	1
+../Core/Src/ICM20602.c:171:6:ICM20602_Get3AxisGyroRawData	1
+../Core/Src/ICM20602.c:181:6:ICM20602_Get3AxisAccRawData	1

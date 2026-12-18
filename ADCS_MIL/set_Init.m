@@ -6,8 +6,8 @@ clear;
 epoch.Year = 2024;
 epoch.Month = 10;
 epoch.Day = 12;
-epoch.Hour = 12;
-epoch.Minute = 24;
+epoch.Hour = 14;
+epoch.Minute = 36;
 epoch.Second = 45;
 epoch.DecimalYear = decyear(epoch.Year, epoch.Month, epoch.Day, epoch.Hour, epoch.Minute, epoch.Second);
 % =========================================================================
@@ -16,7 +16,7 @@ epoch.DecimalYear = decyear(epoch.Year, epoch.Month, epoch.Day, epoch.Hour, epoc
 Semi_major_axis = 6871000;                     % (m) - Altitude 500km -> 6371+500
 Inclination = 97.4;                            % (deg) - SSO Orbit inclination
 RAAN = 45;                                     % (deg) 45
-Argument_of_latitude = 125;                     % (deg) 95
+Argument_of_latitude = 280;                     % (deg) 95
 simulator.EarthGConst = 3.986004418e14;        % Earth's standard gravitational parameter in m^3/s^2
 % =========================================================================
 %% Attitude Kinematics & Dynamics
@@ -34,7 +34,7 @@ attitude.Psi0 = Euler_Angle(3);
 rng(1);
 OmegaUnit = randn(3,1);
 OmegaUnit = OmegaUnit./norm(OmegaUnit);
-OmegaNorm = 30;                              %deg/s - Max tip-off rate
+OmegaNorm = 1;                              %deg/s - Max tip-off rate
 Omega = deg2rad(OmegaNorm).*OmegaUnit;
 attitude.P0 = Omega(1);
 attitude.Q0 = Omega(2);
@@ -470,6 +470,7 @@ MEKF.R_mag = (MEKF.sigma_mag^2) * eye(3);
 MEKF.R_css = (MEKF.sigma_css^2) * eye(3);
 
 % 3. Initial State and Covariance (Scalar-First: q = [q_scalar; q_vec])
-MEKF.q0    = [1; 0; 0; 0];                       % [q1 (scalar); q2; q3; q4]
+% MEKF.q0    = [1; 0; 0; 0];                       % [q1 (scalar); q2; q3; q4]
+MEKF.q0 = [0.9450; -0.1850; -0.2200; 0.1450];
 MEKF.bias0 = [0; 0; 0];                          % Initial gyro bias [rad/s]
 MEKF.P0    = diag([0.1, 0.1, 0.1, 1e-4, 1e-4, 1e-4]);
