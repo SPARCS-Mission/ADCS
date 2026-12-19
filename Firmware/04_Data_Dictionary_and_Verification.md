@@ -1,7 +1,6 @@
 # Data Dictionary & Verification Checklist
 
-This note explains every key output variable in plain English so anyone joining the ADCS team can inspect and use the driver immediately.
-
+This note explains every key output variable.
 ## 1. Key Concepts for Non-Specialists
 
 - **ECEF (Earth-Centered, Earth-Fixed):** A 3D Cartesian coordinate frame with its origin at Earth's center of mass that rotates with the Earth. On the ground, $`\lvert \mathbf{r}_{\text{ECEF}} \rvert \approx 6{,}371\text{ km}`$; in 500 km LEO, $`\lvert \mathbf{r}_{\text{ECEF}}\rvert \approx 6{,}871\text{ km}`$. We use `double` (64-bit) because 32-bit `float` loses ~0.5 m precision at Earth-radius scales.

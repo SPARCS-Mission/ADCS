@@ -42,7 +42,7 @@ Core/Src/main.o: ../Core/Src/main.c ../Core/Inc/main.h \
  ../Core/Inc/memorymap.h ../Core/Inc/spi.h ../Core/Inc/tim.h \
  ../Core/Inc/usart.h ../Core/Inc/gpio.h ../Core/Inc/GNSS.h \
  ../Core/Inc/ICM20602.h ../Core/Inc/LIS2MDLDriver.h \
- D:/ROJECTS/ACC/ADCS00/ADCSBoard/ADCSBoard_v0_12_08_2026/ADCSBoard_v0/Drivers/BSP/Components/lis2mdl/lis2mdl_reg.h \
+ C:/Users/draza/Documents/GitHub/ADCS/Firmware/ADCSBoard_v0/Drivers/BSP/Components/lis2mdl/lis2mdl_reg.h \
  ../Core/Inc/custom_bus.h ../Core/Inc/custom_conf.h \
  ../Core/Inc/custom_errno.h
 ../Core/Inc/main.h:
@@ -98,7 +98,7 @@ Core/Src/main.o: ../Core/Src/main.c ../Core/Inc/main.h \
 ../Core/Inc/GNSS.h:
 ../Core/Inc/ICM20602.h:
 ../Core/Inc/LIS2MDLDriver.h:
-D:/ROJECTS/ACC/ADCS00/ADCSBoard/ADCSBoard_v0_12_08_2026/ADCSBoard_v0/Drivers/BSP/Components/lis2mdl/lis2mdl_reg.h:
+C:/Users/draza/Documents/GitHub/ADCS/Firmware/ADCSBoard_v0/Drivers/BSP/Components/lis2mdl/lis2mdl_reg.h:
 ../Core/Inc/custom_bus.h:
 ../Core/Inc/custom_conf.h:
 ../Core/Inc/custom_errno.h:

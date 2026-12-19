@@ -1866,7 +1866,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x5f2 ./Core/Src/memorymap.o
  .debug_macro   0x00000000      0x228 ./Core/Src/memorymap.o
  .debug_line    0x00000000      0x95a ./Core/Src/memorymap.o
- .debug_str     0x00000000   0x168e99 ./Core/Src/memorymap.o
+ .debug_str     0x00000000   0x168e8f ./Core/Src/memorymap.o
  .comment       0x00000000       0x44 ./Core/Src/memorymap.o
  .ARM.attributes
                 0x00000000       0x32 ./Core/Src/memorymap.o
@@ -2984,7 +2984,7 @@ Discarded input sections
  .debug_macro   0x00000000       0x20 ./Drivers/BSP/Components/lis2mdl/lis2mdl.o
  .debug_macro   0x00000000       0x35 ./Drivers/BSP/Components/lis2mdl/lis2mdl.o
  .debug_line    0x00000000      0xe01 ./Drivers/BSP/Components/lis2mdl/lis2mdl.o
- .debug_str     0x00000000     0x8ac6 ./Drivers/BSP/Components/lis2mdl/lis2mdl.o
+ .debug_str     0x00000000     0x8abc ./Drivers/BSP/Components/lis2mdl/lis2mdl.o
  .comment       0x00000000       0x44 ./Drivers/BSP/Components/lis2mdl/lis2mdl.o
  .debug_frame   0x00000000      0x3b8 ./Drivers/BSP/Components/lis2mdl/lis2mdl.o
  .ARM.attributes
@@ -3857,7 +3857,7 @@ Discarded input sections
  .debug_macro   0x00000000       0xa6 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_adc_ex.o
  .debug_macro   0x00000000      0x5f2 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_adc_ex.o
  .debug_line    0x00000000     0x22f6 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_adc_ex.o
- .debug_str     0x00000000   0x1699e5 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_adc_ex.o
+ .debug_str     0x00000000   0x1699db ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_adc_ex.o
  .comment       0x00000000       0x44 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_adc_ex.o
  .debug_frame   0x00000000      0x92c ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_adc_ex.o
  .ARM.attributes
@@ -4361,7 +4361,7 @@ Discarded input sections
  .debug_macro   0x00000000       0xa6 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma_ex.o
  .debug_macro   0x00000000      0x5f2 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma_ex.o
  .debug_line    0x00000000     0x1278 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma_ex.o
- .debug_str     0x00000000   0x168b6f ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma_ex.o
+ .debug_str     0x00000000   0x168b65 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma_ex.o
  .comment       0x00000000       0x44 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma_ex.o
  .debug_frame   0x00000000      0x174 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma_ex.o
  .ARM.attributes
@@ -4531,7 +4531,7 @@ Discarded input sections
  .debug_macro   0x00000000       0xa6 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_exti.o
  .debug_macro   0x00000000      0x5f2 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_exti.o
  .debug_line    0x00000000      0xdf7 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_exti.o
- .debug_str     0x00000000   0x1688c5 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_exti.o
+ .debug_str     0x00000000   0x1688bb ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_exti.o
  .comment       0x00000000       0x44 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_exti.o
  .debug_frame   0x00000000      0x174 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_exti.o
  .ARM.attributes
@@ -5049,7 +5049,7 @@ Discarded input sections
  .debug_macro   0x00000000       0xa6 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.o
  .debug_macro   0x00000000      0x5f2 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.o
  .debug_line    0x00000000      0xda7 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.o
- .debug_str     0x00000000   0x168a12 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.o
+ .debug_str     0x00000000   0x168a08 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.o
  .comment       0x00000000       0x44 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.o
  .debug_frame   0x00000000      0x1fc ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.o
  .ARM.attributes
@@ -5261,7 +5261,7 @@ Discarded input sections
  .debug_macro   0x00000000       0xa6 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash_ex.o
  .debug_macro   0x00000000      0x5f2 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash_ex.o
  .debug_line    0x00000000     0x10fa ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash_ex.o
- .debug_str     0x00000000   0x168d29 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash_ex.o
+ .debug_str     0x00000000   0x168d1f ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash_ex.o
  .comment       0x00000000       0x44 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash_ex.o
  .debug_frame   0x00000000      0x484 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash_ex.o
  .ARM.attributes
@@ -5584,7 +5584,7 @@ Discarded input sections
  .debug_macro   0x00000000       0xa6 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.o
  .debug_macro   0x00000000      0x5f2 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.o
  .debug_line    0x00000000      0xae1 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.o
- .debug_str     0x00000000   0x1686e7 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.o
+ .debug_str     0x00000000   0x1686dd ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.o
  .comment       0x00000000       0x44 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.o
  .debug_frame   0x00000000      0x1bc ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.o
  .ARM.attributes
@@ -6224,7 +6224,7 @@ Discarded input sections
  .debug_macro   0x00000000       0xa6 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.o
  .debug_macro   0x00000000      0x5f2 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.o
  .debug_line    0x00000000     0x15a3 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.o
- .debug_str     0x00000000   0x168ddc ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.o
+ .debug_str     0x00000000   0x168dd2 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.o
  .comment       0x00000000       0x44 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.o
  .debug_frame   0x00000000      0x34c ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.o
  .ARM.attributes
@@ -6410,7 +6410,7 @@ Discarded input sections
  .debug_macro   0x00000000       0xa6 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr.o
  .debug_macro   0x00000000      0x5f2 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr.o
  .debug_line    0x00000000      0xb86 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr.o
- .debug_str     0x00000000   0x168a26 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr.o
+ .debug_str     0x00000000   0x168a1c ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr.o
  .comment       0x00000000       0x44 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr.o
  .debug_frame   0x00000000      0x254 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr.o
  .ARM.attributes
@@ -7340,7 +7340,7 @@ Discarded input sections
  .debug_macro   0x00000000       0xa6 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi_ex.o
  .debug_macro   0x00000000      0x5f2 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi_ex.o
  .debug_line    0x00000000      0xa89 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi_ex.o
- .debug_str     0x00000000   0x168c2f ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi_ex.o
+ .debug_str     0x00000000   0x168c25 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi_ex.o
  .comment       0x00000000       0x44 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi_ex.o
  .debug_frame   0x00000000       0x88 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi_ex.o
  .ARM.attributes
@@ -10853,84 +10853,84 @@ LOAD C:/ST/STM32CubeIDE_1.18.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.ext
  .debug_macro   0x0003b742      0x31a ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.o
  .debug_macro   0x0003ba5c      0x2fb ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.o
 
-.debug_line     0x00000000    0x2ed49
+.debug_line     0x00000000    0x2ed35
  .debug_line    0x00000000     0x1ac1 ./Core/Src/GNSS.o
  .debug_line    0x00001ac1      0xb83 ./Core/Src/ICM20602.o
- .debug_line    0x00002644      0xd2f ./Core/Src/LIS2MDLDriver.o
- .debug_line    0x00003373      0xa65 ./Core/Src/adc.o
- .debug_line    0x00003dd8      0x969 ./Core/Src/bdma.o
- .debug_line    0x00004741      0xb59 ./Core/Src/custom_bus.o
- .debug_line    0x0000529a      0x96f ./Core/Src/dma.o
- .debug_line    0x00005c09      0xbb8 ./Core/Src/fdcan.o
- .debug_line    0x000067c1      0x9cf ./Core/Src/gpio.o
- .debug_line    0x00007190      0xab6 ./Core/Src/i2c.o
- .debug_line    0x00007c46     0x1121 ./Core/Src/main.o
- .debug_line    0x00008d67      0xc22 ./Core/Src/spi.o
- .debug_line    0x00009989      0x96a ./Core/Src/stm32h7xx_hal_msp.o
- .debug_line    0x0000a2f3      0xb22 ./Core/Src/stm32h7xx_it.o
- .debug_line    0x0000ae15      0x8ac ./Core/Src/syscalls.o
- .debug_line    0x0000b6c1      0x588 ./Core/Src/sysmem.o
- .debug_line    0x0000bc49      0xb5f ./Core/Src/system_stm32h7xx.o
- .debug_line    0x0000c7a8      0xa63 ./Core/Src/tim.o
- .debug_line    0x0000d20b      0xdce ./Core/Src/usart.o
- .debug_line    0x0000dfd9       0x7b ./Core/Startup/startup_stm32h723vgtx.o
- .debug_line    0x0000e054      0xde4 ./Drivers/BSP/Components/lis2mdl/lis2mdl_reg.o
- .debug_line    0x0000ee38      0xfd4 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal.o
- .debug_line    0x0000fe0c     0x2867 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_adc.o
- .debug_line    0x00012673      0xf2d ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_cortex.o
- .debug_line    0x000135a0     0x28c7 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.o
- .debug_line    0x00015e67     0x29ce ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_fdcan.o
- .debug_line    0x00018835      0xdb8 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.o
- .debug_line    0x000195ed     0x3cba ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c.o
- .debug_line    0x0001d2a7      0xad1 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c_ex.o
- .debug_line    0x0001dd78     0x1012 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr_ex.o
- .debug_line    0x0001ed8a     0x1551 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc.o
- .debug_line    0x000202db     0x1e05 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc_ex.o
- .debug_line    0x000220e0     0x22d5 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.o
- .debug_line    0x000243b5     0x4123 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim.o
- .debug_line    0x000284d8     0x1f61 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim_ex.o
- .debug_line    0x0002a439     0x3a37 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.o
- .debug_line    0x0002de70      0xed9 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.o
+ .debug_line    0x00002644      0xd25 ./Core/Src/LIS2MDLDriver.o
+ .debug_line    0x00003369      0xa65 ./Core/Src/adc.o
+ .debug_line    0x00003dce      0x969 ./Core/Src/bdma.o
+ .debug_line    0x00004737      0xb59 ./Core/Src/custom_bus.o
+ .debug_line    0x00005290      0x96f ./Core/Src/dma.o
+ .debug_line    0x00005bff      0xbb8 ./Core/Src/fdcan.o
+ .debug_line    0x000067b7      0x9cf ./Core/Src/gpio.o
+ .debug_line    0x00007186      0xab6 ./Core/Src/i2c.o
+ .debug_line    0x00007c3c     0x1117 ./Core/Src/main.o
+ .debug_line    0x00008d53      0xc22 ./Core/Src/spi.o
+ .debug_line    0x00009975      0x96a ./Core/Src/stm32h7xx_hal_msp.o
+ .debug_line    0x0000a2df      0xb22 ./Core/Src/stm32h7xx_it.o
+ .debug_line    0x0000ae01      0x8ac ./Core/Src/syscalls.o
+ .debug_line    0x0000b6ad      0x588 ./Core/Src/sysmem.o
+ .debug_line    0x0000bc35      0xb5f ./Core/Src/system_stm32h7xx.o
+ .debug_line    0x0000c794      0xa63 ./Core/Src/tim.o
+ .debug_line    0x0000d1f7      0xdce ./Core/Src/usart.o
+ .debug_line    0x0000dfc5       0x7b ./Core/Startup/startup_stm32h723vgtx.o
+ .debug_line    0x0000e040      0xde4 ./Drivers/BSP/Components/lis2mdl/lis2mdl_reg.o
+ .debug_line    0x0000ee24      0xfd4 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal.o
+ .debug_line    0x0000fdf8     0x2867 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_adc.o
+ .debug_line    0x0001265f      0xf2d ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_cortex.o
+ .debug_line    0x0001358c     0x28c7 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.o
+ .debug_line    0x00015e53     0x29ce ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_fdcan.o
+ .debug_line    0x00018821      0xdb8 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.o
+ .debug_line    0x000195d9     0x3cba ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c.o
+ .debug_line    0x0001d293      0xad1 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c_ex.o
+ .debug_line    0x0001dd64     0x1012 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr_ex.o
+ .debug_line    0x0001ed76     0x1551 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc.o
+ .debug_line    0x000202c7     0x1e05 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc_ex.o
+ .debug_line    0x000220cc     0x22d5 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.o
+ .debug_line    0x000243a1     0x4123 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim.o
+ .debug_line    0x000284c4     0x1f61 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim_ex.o
+ .debug_line    0x0002a425     0x3a37 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.o
+ .debug_line    0x0002de5c      0xed9 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.o
 
-.debug_str      0x00000000   0x179155
- .debug_str     0x00000000   0x179155 ./Core/Src/GNSS.o
-                             0x16aaa3 (size before relaxing)
- .debug_str     0x00179155   0x169c4a ./Core/Src/ICM20602.o
- .debug_str     0x00179155   0x16aac6 ./Core/Src/LIS2MDLDriver.o
- .debug_str     0x00179155   0x169bcd ./Core/Src/adc.o
- .debug_str     0x00179155   0x1698ea ./Core/Src/bdma.o
- .debug_str     0x00179155   0x169880 ./Core/Src/custom_bus.o
- .debug_str     0x00179155   0x1698e7 ./Core/Src/dma.o
- .debug_str     0x00179155   0x169a61 ./Core/Src/fdcan.o
- .debug_str     0x00179155   0x1691a5 ./Core/Src/gpio.o
- .debug_str     0x00179155   0x169b38 ./Core/Src/i2c.o
- .debug_str     0x00179155   0x16c56a ./Core/Src/main.o
- .debug_str     0x00179155   0x169b5f ./Core/Src/spi.o
- .debug_str     0x00179155   0x1690da ./Core/Src/stm32h7xx_hal_msp.o
- .debug_str     0x00179155   0x16966f ./Core/Src/stm32h7xx_it.o
- .debug_str     0x00179155     0x9a4d ./Core/Src/syscalls.o
- .debug_str     0x00179155     0x77eb ./Core/Src/sysmem.o
- .debug_str     0x00179155   0x168a55 ./Core/Src/system_stm32h7xx.o
- .debug_str     0x00179155   0x1698b6 ./Core/Src/tim.o
- .debug_str     0x00179155   0x16a432 ./Core/Src/usart.o
- .debug_str     0x00179155       0x8f ./Core/Startup/startup_stm32h723vgtx.o
- .debug_str     0x00179155     0x8843 ./Drivers/BSP/Components/lis2mdl/lis2mdl_reg.o
- .debug_str     0x00179155   0x169aa0 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal.o
- .debug_str     0x00179155   0x169ac5 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_adc.o
- .debug_str     0x00179155   0x1693ba ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_cortex.o
- .debug_str     0x00179155   0x1691cb ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.o
- .debug_str     0x00179155   0x16a796 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_fdcan.o
- .debug_str     0x00179155   0x168a61 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.o
- .debug_str     0x00179155   0x169b00 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c.o
- .debug_str     0x00179155   0x168ea6 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c_ex.o
- .debug_str     0x00179155   0x168e69 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr_ex.o
- .debug_str     0x00179155   0x168de4 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc.o
- .debug_str     0x00179155   0x1692fc ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc_ex.o
- .debug_str     0x00179155   0x169167 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.o
- .debug_str     0x00179155   0x169be2 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim.o
- .debug_str     0x00179155   0x16958f ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim_ex.o
- .debug_str     0x00179155   0x169984 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.o
- .debug_str     0x00179155   0x168f44 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.o
+.debug_str      0x00000000   0x179196
+ .debug_str     0x00000000   0x179196 ./Core/Src/GNSS.o
+                             0x16aa99 (size before relaxing)
+ .debug_str     0x00179196   0x169c40 ./Core/Src/ICM20602.o
+ .debug_str     0x00179196   0x16aabc ./Core/Src/LIS2MDLDriver.o
+ .debug_str     0x00179196   0x169bc3 ./Core/Src/adc.o
+ .debug_str     0x00179196   0x1698e0 ./Core/Src/bdma.o
+ .debug_str     0x00179196   0x169876 ./Core/Src/custom_bus.o
+ .debug_str     0x00179196   0x1698dd ./Core/Src/dma.o
+ .debug_str     0x00179196   0x169a57 ./Core/Src/fdcan.o
+ .debug_str     0x00179196   0x16919b ./Core/Src/gpio.o
+ .debug_str     0x00179196   0x169b2e ./Core/Src/i2c.o
+ .debug_str     0x00179196   0x16c560 ./Core/Src/main.o
+ .debug_str     0x00179196   0x169b55 ./Core/Src/spi.o
+ .debug_str     0x00179196   0x1690d0 ./Core/Src/stm32h7xx_hal_msp.o
+ .debug_str     0x00179196   0x169665 ./Core/Src/stm32h7xx_it.o
+ .debug_str     0x00179196     0x9a43 ./Core/Src/syscalls.o
+ .debug_str     0x00179196     0x77e1 ./Core/Src/sysmem.o
+ .debug_str     0x00179196   0x168a4b ./Core/Src/system_stm32h7xx.o
+ .debug_str     0x00179196   0x1698ac ./Core/Src/tim.o
+ .debug_str     0x00179196   0x16a428 ./Core/Src/usart.o
+ .debug_str     0x00179196       0x8f ./Core/Startup/startup_stm32h723vgtx.o
+ .debug_str     0x00179196     0x8839 ./Drivers/BSP/Components/lis2mdl/lis2mdl_reg.o
+ .debug_str     0x00179196   0x169a96 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal.o
+ .debug_str     0x00179196   0x169abb ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_adc.o
+ .debug_str     0x00179196   0x1693b0 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_cortex.o
+ .debug_str     0x00179196   0x1691c1 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.o
+ .debug_str     0x00179196   0x16a78c ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_fdcan.o
+ .debug_str     0x00179196   0x168a57 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.o
+ .debug_str     0x00179196   0x169af6 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c.o
+ .debug_str     0x00179196   0x168e9c ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c_ex.o
+ .debug_str     0x00179196   0x168e5f ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr_ex.o
+ .debug_str     0x00179196   0x168dda ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc.o
+ .debug_str     0x00179196   0x1692f2 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc_ex.o
+ .debug_str     0x00179196   0x16915d ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.o
+ .debug_str     0x00179196   0x169bd8 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim.o
+ .debug_str     0x00179196   0x169585 ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim_ex.o
+ .debug_str     0x00179196   0x16997a ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.o
+ .debug_str     0x00179196   0x168f3a ./Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.o
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 ./Core/Src/GNSS.o

@@ -80,7 +80,7 @@ uint8_t UART4_rxBuffer[50] = {0};
 uint8_t UART5_rxBuffer[50] = {0};
 uint8_t UART8_rxBuffer[50] = {0};
 
-// --- GNSS FSW Variables ---
+// GNSS FSW Variables
 volatile uint32_t gnssRxByteCount = 0U;
 volatile bool     gnssUkfReady    = false;
 GNSS_Handle_t     GNSS_Handle;
@@ -392,7 +392,7 @@ int main(void)
   INS_Init();
   lis2mdl_init();
 
-  // --- GNSS FSW Initialization ---
+  // GNSS FSW Initialization
   // Allow NEO-M8T to boot after nRST release, then negotiate 9600 -> 115200 UBX link
   HAL_Delay(1000);
   GNSS_Init(&GNSS_Handle, &huart7, GNSS_DMA_Buffer, GNSS_DMA_BUFFER_SIZE);
@@ -413,11 +413,11 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-    // --- Continuously poll GNSS DMA ring buffer & watchdog ---
+    // Continuously poll GNSS DMA ring buffer & watchdog
     GNSS_Poll(&GNSS_Handle);
     gnssRxByteCount = GNSS_Handle.diag.rxByteCount;
 
-    // --- Update propagated onboard UTC clock & handle synchronized 1 Hz FSW epoch ---
+    // Update propagated onboard UTC clock & handle synchronized 1 Hz FSW epoch
     (void)GNSS_GetUtcTime(&GNSS_Handle, &SystemUtcClock);
 
     if (GNSS_Handle.newSolutionReady) {
@@ -433,7 +433,7 @@ int main(void)
         }
     }
 
-    // --- Auto-retry UBX configuration if synchronized epochs have not started yet ---
+    // Auto-retry UBX configuration if synchronized epochs have not started yet
     if ((GNSS_Handle.diag.solutionCount == 0U) &&
         (GNSS_Handle.diag.configAttemptCount < GNSS_MAX_CONFIG_RETRIES) &&
         ((HAL_GetTick() - lastGnssRetryTick) >= GNSS_RETRY_PERIOD_MS)) {
@@ -441,7 +441,7 @@ int main(void)
         GNSS_Configure(&GNSS_Handle);
     }
 
-    // --- Other Board Tasks (paced at 1 Hz so GNSS_Poll runs continuously) ---
+    // Other Board Tasks (paced at 1 Hz so GNSS_Poll runs continuously)
     if ((HAL_GetTick() - lastBoardTaskTick) >= BOARD_TASK_PERIOD_MS) {
         lastBoardTaskTick = HAL_GetTick();
 

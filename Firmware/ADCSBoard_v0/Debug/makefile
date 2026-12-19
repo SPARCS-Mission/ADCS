@@ -85,8 +85,8 @@ all: main-build
 main-build: ADCSBoard_v0.elf secondary-outputs
 
 # Tool invocations
-ADCSBoard_v0.elf ADCSBoard_v0.map: $(OBJS) $(USER_OBJS) D:\ROJECTS\ACC\ADCS00\ADCSBoard\ADCSBoard_v0_12_08_2026\ADCSBoard_v0\STM32H723VGTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-g++ -o "ADCSBoard_v0.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m7 -T"D:\ROJECTS\ACC\ADCS00\ADCSBoard\ADCSBoard_v0_12_08_2026\ADCSBoard_v0\STM32H723VGTX_FLASH.ld" -Wl,-Map="ADCSBoard_v0.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -lstdc++ -lsupc++ -Wl,--end-group
+ADCSBoard_v0.elf ADCSBoard_v0.map: $(OBJS) $(USER_OBJS) C:\Users\draza\Documents\GitHub\ADCS\Firmware\ADCSBoard_v0\STM32H723VGTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-g++ -o "ADCSBoard_v0.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m7 -T"C:\Users\draza\Documents\GitHub\ADCS\Firmware\ADCSBoard_v0\STM32H723VGTX_FLASH.ld" -Wl,-Map="ADCSBoard_v0.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -lstdc++ -lsupc++ -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 

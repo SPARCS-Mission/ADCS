@@ -21,7 +21,7 @@ Every UBX packet follows this exact byte layout:
   ```math
   \text{CK\_A} = (\text{CK\_A} + \text{byte}) \bmod 256, \qquad \text{CK\_B} = (\text{CK\_B} + \text{CK\_A}) \bmod 256
   ```
-- In our driver, checksums are always computed dynamically in `GNSS_SendUbx()`—never hardcoded—to eliminate manual byte errors.
+- In our driver, checksums are always computed dynamically in `GNSS_SendUbx()`, never hardcoded, to eliminate manual byte errors.
 
 ## 3. Startup Sequence & Safe `9600 → 115200` Baud Handoff
 

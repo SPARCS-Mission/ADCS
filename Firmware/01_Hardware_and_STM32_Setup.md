@@ -13,7 +13,7 @@ This note documents the physical connections on `ADCS_V1` and the required STM32
 | `RF_IN` | — | Pin 11 (`RF_IN`) | Antenna → GNSS | Direct to U.FL connector `J6` (no bias-tee) |
 | `VCC_RF` | — | Pin 9 (`VCC_RF`) | Unconnected | No DC power supplied to antenna |
 
-## 2. Critical Hardware Caveats (Read Before Modifying)
+## 2. Critical Hardware Caveats
 
 1. **`PA0 (LNA_EN)` Must Stay High-Impedance (`GPIO_Input`):**
    On the NEO-M8T, pin 14 (`LNA_EN`) is an **output** driven `HIGH` (3.3 V) by the receiver. On `ADCS_V1`, it was wired to `PA0`. If `PA0` is configured as `GPIO_Output (LOW)`, it shorts the NEO-M8T output to ground and causes bus contention. Setting `PA0` to `GPIO_Input` (No Pull) safely isolates it.

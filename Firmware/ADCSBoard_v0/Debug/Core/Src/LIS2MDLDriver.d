@@ -1,6 +1,6 @@
 Core/Src/LIS2MDLDriver.o: ../Core/Src/LIS2MDLDriver.c \
  ../Core/Inc/LIS2MDLDriver.h \
- D:/ROJECTS/ACC/ADCS00/ADCSBoard/ADCSBoard_v0_12_08_2026/ADCSBoard_v0/Drivers/BSP/Components/lis2mdl/lis2mdl_reg.h \
+ C:/Users/draza/Documents/GitHub/ADCS/Firmware/ADCSBoard_v0/Drivers/BSP/Components/lis2mdl/lis2mdl_reg.h \
  ../Core/Inc/custom_bus.h ../Core/Inc/custom_conf.h \
  ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal.h \
  ../Core/Inc/stm32h7xx_hal_conf.h \
@@ -42,7 +42,7 @@ Core/Src/LIS2MDLDriver.o: ../Core/Src/LIS2MDLDriver.c \
  ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_uart_ex.h \
  ../Core/Inc/custom_errno.h ../Core/Inc/main.h
 ../Core/Inc/LIS2MDLDriver.h:
-D:/ROJECTS/ACC/ADCS00/ADCSBoard/ADCSBoard_v0_12_08_2026/ADCSBoard_v0/Drivers/BSP/Components/lis2mdl/lis2mdl_reg.h:
+C:/Users/draza/Documents/GitHub/ADCS/Firmware/ADCSBoard_v0/Drivers/BSP/Components/lis2mdl/lis2mdl_reg.h:
 ../Core/Inc/custom_bus.h:
 ../Core/Inc/custom_conf.h:
 ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal.h:
